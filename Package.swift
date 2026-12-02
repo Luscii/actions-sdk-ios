@@ -16,23 +16,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Actions",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.4.0/Actions.xcframework.zip",
-            checksum: "09e47a0bd6eef90b143a3caf5dc5f4eec436bc837f30ee996fc294846669ab24"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/Actions.xcframework.zip",
+            checksum: "b7b07c02695ed0c70597ab09fe822298f1e9cdb367f2367106146adce161fe75"
         ),
         .binaryTarget(
             name: "Centraal",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.4.0/Centraal.xcframework.zip",
-            checksum: "f5f69906b4f41bb2673c9837238365bc374c4d46ccf35a1f86cde0848e572429"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/Centraal.xcframework.zip",
+            checksum: "5530e29a693bcff400b8f5e8168d003221afb0b259eb382fa1822536880de5c9"
         ),
         .binaryTarget(
             name: "HTTPii",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.4.0/HTTPii.xcframework.zip",
-            checksum: "38ec7a6778d619dad3919114691f11fb334fbe17ecd00d1e8b02e66b468697ef"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/HTTPii.xcframework.zip",
+            checksum: "4f2fd0aa2a84d2e7922ade3d2466d0b6eb12ed3ec730ee30ed3850ce9766a8d3"
         ),
         .binaryTarget(
             name: "Measurements",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.4.0/Measurements.xcframework.zip",
-            checksum: "73573d7614de24485d8d882405c8cc70584932ab5303c5da2f8338ece575ef6c"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/Measurements.xcframework.zip",
+            checksum: "3a148912e2b58943c8a71db4167a5846b1746f4d9c21e4893fd213f9e40fde37"
         ),
         .target(
             name: "ActionsKit",
