@@ -16,23 +16,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Actions",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/Actions.xcframework.zip",
-            checksum: "b7b07c02695ed0c70597ab09fe822298f1e9cdb367f2367106146adce161fe75"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.2/Actions.xcframework.zip",
+            checksum: "1d677647b199c63ca5ab6a96be226390cb7f68f35a4bdf3f65c08934fde8a2ee"
         ),
         .binaryTarget(
             name: "Centraal",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/Centraal.xcframework.zip",
-            checksum: "5530e29a693bcff400b8f5e8168d003221afb0b259eb382fa1822536880de5c9"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.2/Centraal.xcframework.zip",
+            checksum: "f69dab187a651be9cca96a175d86b617cac0a01733bb536ec8cae63c36fd7e40"
         ),
         .binaryTarget(
             name: "HTTPii",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/HTTPii.xcframework.zip",
-            checksum: "4f2fd0aa2a84d2e7922ade3d2466d0b6eb12ed3ec730ee30ed3850ce9766a8d3"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.2/HTTPii.xcframework.zip",
+            checksum: "42c67ed69ab56f49a03e114496a640bdd8ebeb39784b728daba5aefe3a42ff91"
         ),
         .binaryTarget(
             name: "Measurements",
-            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.1/Measurements.xcframework.zip",
-            checksum: "3a148912e2b58943c8a71db4167a5846b1746f4d9c21e4893fd213f9e40fde37"
+            url: "https://github.com/Luscii/actions-sdk-ios/releases/download/2.5.0-beta.2/Measurements.xcframework.zip",
+            checksum: "aec19848713ad5aa642694413ac52f4c085909b5d4ea2fb8d82963fac28a305a"
         ),
         .target(
             name: "ActionsKit",
